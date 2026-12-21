@@ -1,10 +1,12 @@
-# resources for learning mathematics
+# Resources for learning mathematics
 
-I wanted to point out many resources for learning mathematics
+## Introduction
 
-I can update this document over time, and add new resources to the list
+Here is a list of resources for learning mathematics.
 
-Here is a list of resources for learning mathematics:
+I plan to update this document, and add to it, over time.
+
+## Resources
 
 1. The Art of Problem Solving e-books: https://artofproblemsolving.com/store/online
     - These e-books help you solve problems on the Mathcounts, AMC, AIME, USAMO, IMO, and Putnam exams
