@@ -15,7 +15,7 @@ I plan to update this glossary, and add to it, over time.
 | Analysis | Analysis is the rigorous study of mathematical objects. (Source: Analysis I by Terence Tao) |
 | Antiderivative | An antiderivative of f(x) is any function whose derivative is f(x) |
 | Argument | An argument is a series of statements that works toward a conclusion |
-| Arithmetic | (1) Arithmetic is the field of math concerned with calculation (2) Math using the basic arithmetic operations (e.g. addition, subtraction, multiplication, division, powers and roots) |
+| Arithmetic | (1) Arithmetic is the field of math concerned with calculation (2) Arithmetic is math using the basic arithmetic operations (e.g. addition, subtraction, multiplication, division, powers and roots) |
 | Best case scenario | The best possible outcome |
 | Best decision | The best possible decision |
 | Best move | The best possible move |
