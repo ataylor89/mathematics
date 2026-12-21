@@ -20,7 +20,7 @@ I plan to update this glossary, and add to it, over time.
 | Best decision | The best possible decision |
 | Best move | The best possible move |
 | Calculus | Calculus is the field of math concerned with calculating a slope, an area, or a volume |
-| Cauchy sequence | (1) A sequence of rational numbers aₙ is a Cauchy sequence if for every rational ε > 0 there exists an integer N ≥ 0 such that \|aⱼ - aₖ\| <= ε for all j, k ≥ N. (Source: Analysis I by Terence Tao) (2) A sequence of rational numbers is a Cauchy sequence if for every rational ε > 0 there exists an index after which any two elements are epsilon-close. |
+| Cauchy sequence | (1) A sequence of rational numbers a<sub>n</sub> is a Cauchy sequence if for every rational ε > 0 there exists an integer N &geq; 0 such that \|a<sub>j</sub> - a<sub>k</sub>\| &leq; ε for all j, k &geq; N. (Source: Analysis I by Terence Tao) (2) A sequence of rational numbers is a Cauchy sequence if for every rational ε > 0 there exists an index after which any two elements are epsilon-close. |
 | Combinatorics | The field of math concerned with counting |
 | Complex number | An expression of the form a + bi, where a and b are real numbers, and i is the imaginary unit |
 | Confidence | Confidence is a measurement of how certain you are (a percentage from 0% to 100%) |
