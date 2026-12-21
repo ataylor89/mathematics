@@ -10,7 +10,7 @@ I plan to update this glossary, and add to it, over time.
 
 | Word | Definition
 |----- | ----------
-| Algebra | (1) The study of equations (2) The field of math concerned with solving for an unknown (3) Arithmetic with variables |
+| Algebra | (1) Algebra is the study of equations (2) Algebra is the field of math concerned with solving for an unknown (3) Algebra is arithmetic with variables |
 | Algorithm | (1) An algorithm is a list of instructions. (2) An algorithm is a procedure that takes an input and produces an output. (Source: Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein) |
 | Analysis | Analysis is the rigorous study of mathematical objects. (Source: Analysis I by Terence Tao) |
 | Antiderivative | An antiderivative of f(x) is any function whose derivative is f(x) |
@@ -19,7 +19,7 @@ I plan to update this glossary, and add to it, over time.
 | Best case scenario | The best possible outcome |
 | Best decision | The best possible decision |
 | Best move | The best possible move |
-| Calculus | The field of math concerned with calculating a slope, an area, or a volume |
+| Calculus | Calculus is the field of math concerned with calculating a slope, an area, or a volume |
 | Cauchy sequence | (1) A sequence of rational numbers aₙ is a Cauchy sequence if for every rational ε > 0 there exists an integer N ≥ 0 such that \|aⱼ - aₖ\| <= ε for all j, k ≥ N (source: Analysis I by Terence Tao). (2) A sequence of rational numbers is a Cauchy sequence if for every rational ε > 0 there exists an index after which any two elements are epsilon-close. (3) Cauchy sequences are a tool that helps us construct real numbers. Every Cauchy sequence is bounded. Some Cauchy sequences, but not all, converge in the rational numbers. Every Cauchy sequence converges in the real numbers. We say that Cauchy sequences are the next best thing to convergent sequences. |
 | Combinatorics | The field of math concerned with counting |
 | Complex number | An expression of the form a + bi, where a and b are real numbers, and i is the imaginary unit |
