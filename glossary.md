@@ -12,7 +12,7 @@ I plan to update this glossary, and add to it, over time.
 |----- | ----------
 | Algebra | (1) The study of equations (2) The field of math concerned with solving for an unknown (3) Arithmetic with variables |
 | Algorithm | (1) An algorithm is a list of instructions. (2) An algorithm is a procedure that takes an input and produces an output. (Source: Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein) |
-| Analysis | Analysis is the rigorous study of mathematical objects (source: Analysis I by Terence Tao) |
+| Analysis | Analysis is the rigorous study of mathematical objects. (Source: Analysis I by Terence Tao) |
 | Antiderivative | An antiderivative of f(x) is any function whose derivative is f(x) |
 | Argument | An argument is a series of statements that works toward a conclusion |
 | Arithmetic | (1) The field of math concerned with calculation (2) Math using the basic arithmetic operations (e.g. addition, subtraction, multiplication, division, powers and roots) |
