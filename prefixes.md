@@ -2,7 +2,7 @@
 
 ## Introduction
 
-My family taught me many important prefixes in the English language, that we often use in logic and analysis.
+My family taught me many important prefixes in the English language, that we often use in reasoning and analysis.
 
 I'll share these prefixes in a table, along with some examples.
 
