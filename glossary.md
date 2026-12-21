@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Here is a glossary for mathematics, computer science, and science in general.
+Here is a glossary for mathematics and science.
 
 I plan to update this glossary, and add to it, over time.
 
