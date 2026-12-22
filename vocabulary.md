@@ -31,7 +31,7 @@ I plan to update this document, and add to it, over time.
 | Definite integral | Let f(x) be a real-valued function that is continuous on the closed interval [a, b]. The definite integral of f(x) from a to b is the rectangle approximation of the area under the curve as the number of rectangles approaches infinity. This rectangle approximation is often called a Riemann sum. The area under the curve is bounded by x=a, x=b, f(x), and y=0. We use the definite integral to calculate the area under a curve. |
 | Derivative | The derivative of a function f is a function f' such that f'(x) = lim h->0 (f(x+h) - f(x))/h at every x in the domain of f where the limit is defined. (Source: Art of Problem Solving Calculus) |
 | Evidence | Data that supports a claim (e.g. there is a lot of evidence for the theory of gravity) |
-| Expected value | The expected value formula is E(x) = Σ P(xᵢ) * xᵢ, where P(xᵢ) is the probability of the ith possible outcome, and xᵢ is the value associated with the ith possible outcome |
+| Expected value | The expected value formula is E(x) = &Sigma; P(x<sub>i</sub>) * x<sub>i</sub>, where P(x<sub>i</sub>) is the probability of the ith possible outcome, and x<sub>i</sub> is the value associated with the ith possible outcome |
 | Expected value argument | An argument based on expected value |
 | Fact | A truth; a certainty |
 | Formula | A formula is a mathematical expression or a mathematical equation. (E.g. πr² is a formula for the area of a circle.) |
