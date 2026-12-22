@@ -6,7 +6,7 @@ I wanted to define some important words in math and science.
 
 I plan to update this document, and add to it, over time.
 
-## Vocabulary
+## Math and science vocabulary
 
 | Word | Definition
 |----- | ----------
