@@ -54,7 +54,7 @@ I plan to update this document, and add to it, over time.
 | Notation | A notation is a language or a sublanguage (e.g. mathematical notation, decimal notation, chess notation) |
 | Number theory | The study of integers and integer-valued functions |
 | Outcome tree | A tree of possible outcomes |
-| Parser | (1) A parser breaks a whole into its parts (2) A parser breaks a word, sentence, or file into its parts (3) The word "parser" comes from the Latin word "pars, partis" which means "part" or "parts" (4) A parser reads an input, deciphers the input, and produces a parse tree, or a parse result, which makes the input easier to work with and understand. An example would be command-line argument parsing (see the built-in Python argparse module). |
+| Parser | A parser is a tool that processes an input and produces a parse tree or a parse result, which makes the input easier to work with and understand. Etymology: from Latin pars, partis (part or parts). Examples: command-line argument parser, JSON parser, CSV parser, lexical parser, syntax parser, natural language parser |
 | Pattern | A pattern is something that repeats |
 | Possibility tree | A tree of possibilities |
 | Prediction | A guess about what will happen |
