@@ -19,7 +19,7 @@ I plan to update this glossary, and add to it, over time.
 | Best case scenario | The best possible outcome |
 | Best decision | The best possible decision |
 | Best move | The best possible move |
-| Bias | An irrational belief or something that causes an irrational belief | Confirmation bias, selection bias |
+| Bias | An irrational belief or something that causes an irrational belief (e.g. confirmation bias, selection bias) |
 | Calculus | Calculus is the field of math concerned with calculating a slope, an area, or a volume |
 | Cauchy sequence | (1) A sequence of rational numbers a<sub>n</sub> is a Cauchy sequence if for every rational ε > 0 there exists an integer N &geq; 0 such that \|a<sub>j</sub> - a<sub>k</sub>\| &leq; ε for all j, k &geq; N. (Source: Analysis I by Terence Tao) (2) A sequence of rational numbers is a Cauchy sequence if for every rational ε > 0 there exists an index after which any two elements are epsilon-close. |
 | Combinatorics | The field of math concerned with counting |
