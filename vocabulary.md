@@ -69,7 +69,9 @@ I plan to update this document, and add to it, over time.
 | Rationale | A reason or an argument |
 | Real analysis | The study of real numbers and real-valued functions |
 | Real number | (Informal) A real number is a point on the number line (Formal) A real number is a Cauchy sequence |
-| Risk | A probability; a probability measurement from 0% to 100% |
+| Reason | A reason is an argument |
+| Reasoning | Reasoning is the study of arguments |
+| Risk | The probability (from 0% to 100%) that a negative outcome will occur |
 | Risk comparison | Comparing the risk profiles of two different decisions |
 | Risk reward analysis | We can measure the risk and reward of a decision |
 | Roots of unity | The nth roots of unity are the n complex solutions to the equation x^n = 1. There are exactly n complex solutions, counting multiplicity. We can actually construct a regular n-gon in the complex plane by plotting the nth roots of unity. For example, we can construct a regular hexagon in the complex plane by plotting the sixth roots of unity. We can use a formula to calculate the nth roots of unity. The nth roots of unity are given by the formula cis(2πk/n), where k is a variable that can assume integer values from 0 to n-1, inclusive, and cis(x) is a complex-valued function defined as cis(x) = cos(x) + isin(x). This can also be written as e^{2πik/n}, if we were to use exponential notation. The notation e^{ix} is defined to mean cis(x) or cos(x) + isin(x). Legend has it that Gauss constructed a regular 17-gon by calculating the 17th roots of unity. It really impressed his audience. I think that Gauss is one of the mathematicians who came up with the formula for calculating the nth roots of unity. He spent a lot of time developing complex numbers and their applications in algebra and geometry. |
