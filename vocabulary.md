@@ -1,12 +1,12 @@
-# Math and science glossary
+# Math and science vocabulary
 
 ## Introduction
 
-Here is a glossary for mathematics and science.
+I wanted to define some important words in math and science.
 
-I plan to update this glossary, and add to it, over time.
+I plan to update this document, and add to it, over time.
 
-## Glossary
+## Vocabulary
 
 | Word | Definition
 |----- | ----------
