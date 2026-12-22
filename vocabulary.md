@@ -75,7 +75,7 @@ I plan to update this document, and add to it, over time.
 | Risk comparison | Comparing the risk profiles of two different decisions |
 | Risk reward analysis | We can measure the risk and reward of a decision |
 | Roots of unity | The nth roots of unity are the n complex solutions to the equation x^n = 1. There are exactly n complex solutions, counting multiplicity. We can actually construct a regular n-gon in the complex plane by plotting the nth roots of unity. For example, we can construct a regular hexagon by plotting the sixth roots of unity. |
-| Structure | A structure is a set with operations and relations. A structure has everything we need to write equations. Examples: real number field, complex number field, groups, rings |
+| Structure | A structure is a set with operations and relations. A structure has everything we need to write equations. Examples: real number field, complex number field, vector space, group, ring |
 | System | (1) A system is a procedure. A system is a list of instructions or a list of steps. (For example, long addition is a system for adding numbers.) (2) A system is a list. (For example, a system of linear equations is a list of linear equations.) (3) A system is a set of parts that work together and form a whole (e.g. digestive system). |
 | The fundamental theorem of algebra | Let P(x) be a polynomial of degree n, where n is a positive integer. Then P(x) has exactly n complex roots and P(x) = 0 has exactly n complex solutions, up to multiplicity. (E.g. the polynomial P(x) = (x-1)^2 has two roots up to multiplicity, because the factor (x-1) repeats two times.) |
 | The fundamental theorem of arithmetic | Every positive integer greater than one has a unique prime factorization. |
