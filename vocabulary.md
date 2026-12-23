@@ -33,7 +33,7 @@ I plan to update this document, and add to it, over time.
 | Evidence | Data that supports a claim (e.g. there is a lot of evidence for the theory of gravity) |
 | Expected value | The expected value formula is E(x) = &Sigma; P(x<sub>i</sub>) * x<sub>i</sub>, where P(x<sub>i</sub>) is the probability of the ith possible outcome, and x<sub>i</sub> is the value associated with the ith possible outcome |
 | Expected value argument | An argument based on expected value |
-| Fact | A truth; a certainty |
+| Fact | A fact is something that is true |
 | Formula | A formula is a mathematical expression or a mathematical equation. (E.g. πr² is a formula for the area of a circle.) |
 | Gaussian elimination | A method for solving a system of linear equations, in which we perform row operations on an augmented matrix. (It can also be used to invert a matrix, if the matrix is invertible.) |
 | Geometry | Geometry is the study of points, lines, and shapes |
