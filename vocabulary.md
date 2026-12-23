@@ -80,7 +80,7 @@ I plan to update this document, and add to it, over time.
 | The fundamental theorem of algebra | Let P(x) be a polynomial of degree n, where n is a positive integer. Then P(x) has exactly n complex roots and P(x) = 0 has exactly n complex solutions, up to multiplicity. (E.g. the polynomial P(x) = (x-1)^2 has two roots up to multiplicity, because the factor (x-1) repeats two times.) |
 | The fundamental theorem of arithmetic | Every positive integer greater than one has a unique prime factorization. |
 | The fundamental theorem of calculus | Let f(x) be a real-valued function that is continuous on the closed interval [a, b]. Then the definite integral of f(x) from a to b is equal to F(b) - F(a), where F is any antiderivative of f. |
-| Theory | A hypothesis |
+| Theory | A theory is a hypothesis that has traction |
 | Trigonometry | The study of the relationships between the side lengths and the angles of a right triangle |
 | Variable | (1) A variable is a name-value pair. A variable has a name and a value. Sometimes, we say a variable has a name, a value, and a type. (2) A variable is a container that holds a value. (3) A variable is a symbol that stands for an unknown value. (Examples) In the equation y = x^2, x and y are variables. In computer science, there are many types of variables, including local variables, global variables, instance variables, class variables, and parameters. |
 | Vector | A vector is a list of numbers |
