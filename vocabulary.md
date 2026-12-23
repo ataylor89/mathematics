@@ -61,7 +61,7 @@ I plan to update this document, and add to it, over time.
 | Prime number | A positive integer greater than one that is only divisible by one and itself |
 | Probability | The chance or likelihood that something will happen |
 | Proof | A proof is an argument that demonstrates a conclusion is true |
-| Property | (1) A property is a statement you can make about some object. (Source: Groups and Fields by D Jeremy Copeland). (2) A property is a thing that belongs to another thing. (Examples) properties of real numbers, properties of prime numbers, properties of a circle, properties of &pi;, properties of a regular polyhedron |
+| Property | (1) A property is a statement you can make about some object. (Source: Groups and Fields by D. Jeremy Copeland). (2) A property is a thing that belongs to another thing. (Examples) Properties of real numbers, properties of prime numbers, properties of a circle, properties of &pi;, properties of a regular polyhedron |
 | Provenance | (1) What came before (e.g. it is so hard to explain the provenance of that tweet) (2) History; the provenance of something is the history of that thing (e.g. the provenance of an appointment, the provenance of an idea) |
 | Qualitative thinking | Thinking in terms of words taken from a world language |
 | Quantitative thinking | Thinking in terms of numbers |
