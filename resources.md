@@ -34,4 +34,5 @@ I plan to update this document, and add to it, over time.
 24. [Asymptote's SourceForge page | Asymptote is a graphics language for drawing digital images](https://asymptote.sourceforge.io/)
 25. [The Asymptote Web Application | Experiment with Asymptote and draw digital images](https://asymptote.ualberta.ca/)
 26. [The works of Archimedes by Sir Thomas Little Heath (1897)](https://math.nyu.edu/Archimedes/Books/ArchimedesInternet.html)
-27. [DuoLingo Math](https://www.duolingo.com/math)
+27. [Euclid's Elements](https://farside.ph.utexas.edu/books/Euclid/Euclid.html)
+28. [DuoLingo Math](https://www.duolingo.com/math)
