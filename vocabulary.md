@@ -83,6 +83,6 @@ I plan to update this document, and add to it, over time.
 | Theory | A hypothesis |
 | Trigonometry | The study of the relationships between the side lengths and the angles of a right triangle |
 | Variable | (1) A variable is a name-value pair. A variable has a name and a value. Sometimes, we say a variable has a name, a value, and a type. (2) A variable is a container that holds a value. (3) A variable is a symbol that stands for an unknown value. (Examples) In the equation y = x^2, x and y are variables. In computer science, there are many types of variables, including local variables, global variables, instance variables, class variables, and parameters. |
-| Vector | A list of numbers |
+| Vector | A vector is a list of numbers |
 | Verify | Confirm that something is true (e.g. verify a story, verify a claim, verify an identity) |
 | Zero | Zero is the first natural number, as defined by the Peano axioms. Zero is the additive identity. |
