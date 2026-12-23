@@ -65,7 +65,7 @@ I plan to update this document, and add to it, over time.
 | Provenance | (1) What came before (e.g. it is so hard to explain the provenance of that tweet) (2) History; the provenance of something is the history of that thing (e.g. the provenance of an appointment, the provenance of an idea) |
 | Qualitative thinking | Thinking in terms of words taken from a world language |
 | Quantitative thinking | Thinking in terms of numbers |
-| Rational number | A rational number is an expression of the form a / b, where a and b are integers and b is non-zero (source: Analysis I by Terence Tao). |
+| Rational number | A rational number is an expression of the form a / b, where a and b are integers and b is non-zero. (Source: Analysis I by Terence Tao) |
 | Rationale | A reason or an argument |
 | Real analysis | The study of real numbers and real-valued functions |
 | Real number | (Informal) A real number is a point on the number line (Formal) A real number is a Cauchy sequence |
