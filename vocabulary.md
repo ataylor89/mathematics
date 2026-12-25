@@ -28,6 +28,7 @@ I plan to update this document, and add to it, over time.
 | Continuity | Let f(x) be a real-valued function. f(x) is continuous at a point a in its domain if lim x->a f(x) = f(a). f(x) is continuous everywhere if it is continuous at every point in its domain. f(x) is continuous on a closed interval [a, b] if it is continuous at every point in the closed interval [a, b]. (Source: Art of Problem Solving Calculus) |
 | Cost benefit analysis | We can measure the cost and benefit of a decision |
 | Decision tree | A tree of possible decisions |
+| Deductive reasoning | Deductive reasoning is proving something with logic |
 | Definite integral | Let f(x) be a real-valued function that is continuous on the closed interval [a, b]. The definite integral of f(x) from a to b is the rectangle approximation of the area under the curve as the number of rectangles approaches infinity. This rectangle approximation is often called a Riemann sum. The area under the curve is bounded by x=a, x=b, f(x), and y=0. We use the definite integral to calculate the area under a curve. |
 | Derivative | The derivative of a function f is a function f' such that f'(x) = lim h->0 (f(x+h) - f(x))/h at every x in the domain of f where the limit is defined. (Source: Art of Problem Solving Calculus by David Patrick) |
 | Evidence | Data that supports a claim (e.g. there is a lot of evidence for the theory of gravity) |
@@ -39,6 +40,7 @@ I plan to update this document, and add to it, over time.
 | Geometry | Geometry is the study of points, lines, and shapes |
 | Idea | An idea is something that is signified. In the context of semiotics, a word has a signifier and a signified. The part that is signified is the idea. |
 | Indefinite integral | The indefinite integral of f(x) is the set of all antiderivatives of f(x). It is a family of functions and it is represented by the general form F(x) + C, where F'(x) = f(x) and C is the constant of integration. Continuity is a sufficient condition for integration. If a function f(x) is continuous on a closed interval [a, b], then it is integrable. |
+| Inductive reasoning | Inductive reasoning is proving something with evidence |
 | Integer | An integer is an expression of the form a - b, where a and b are natural numbers. (Source: Analysis I by Terence Tao) |
 | Limit | (1) The limit of a real-valued function f(x) as x approaches a is equal to L if for all ε > 0 there exists a δ > 0 such that 0 < \|x - a\| < δ implies \|f(x) - L\| < ε. (2) The limit of an infinite sequence a<sub>n</sub> as n approaches infinity is equal to L if for all ε > 0 there exists a positive integer N such that \|a<sub>n</sub> - L\| < ε for all n > N. (3) Limits are a trick that helps you calculate a slope or an area. Also, limits help you evaluate an infinite series or an infinite sequence. |
 | Linear algebra | The study of linear equations |
