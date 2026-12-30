@@ -46,7 +46,7 @@ I plan to update this document, and add to it, over time.
 | Inductive reasoning | Inductive reasoning is proving something with evidence |
 | Integer | An integer is an expression of the form a - b, where a and b are natural numbers. (Source: Analysis I by Terence Tao) |
 | Limit | (1) The limit of a real-valued function f(x) as x approaches a is equal to L if for all ε > 0 there exists a δ > 0 such that 0 < \|x - a\| < δ implies \|f(x) - L\| < ε. (2) The limit of an infinite sequence a<sub>n</sub> as n approaches infinity is equal to L if for all ε > 0 there exists a positive integer N such that \|a<sub>n</sub> - L\| < ε for all n > N. (3) Limits are a trick that helps you calculate a slope or an area. Also, limits help you evaluate an infinite series or an infinite sequence. |
-| Linear algebra | The study of linear equations |
+| Linear algebra | Linear algebra is the study of linear equations |
 | Linear transformation | A linear transformation is an equation of the form y = Ax, where x and y are vectors, and A is a transformation matrix. A linear transformation lets you rotate, reflect, or scale a vector in a coordinate system. It is important to know that a linear transformation can also be written as a system of linear equations. |
 | List of possibilities | A list of possibilities. It is sometimes useful to write down a list of possibilities. |
 | Logical argument | A logical argument is a series of statements that works toward a conclusion |
