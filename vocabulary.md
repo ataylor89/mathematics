@@ -38,6 +38,7 @@ I plan to update this document, and add to it, over time.
 | Formula | A formula is a mathematical expression or a mathematical equation. (E.g. πr² is a formula for the area of a circle.) |
 | Gaussian elimination | A method for solving a system of linear equations, in which we perform row operations on an augmented matrix. (It can also be used to invert a matrix, if the matrix is invertible.) |
 | Geometry | Geometry is the study of points, lines, and shapes |
+| Group theory | (1) Group theory is the study of groups (2) Group theory is the study of symmetries |
 | Idea | An idea is something that is signified. In the context of semiotics, a word has a signifier and a signified. The part that is signified is the idea. |
 | Indefinite integral | The indefinite integral of f(x) is the set of all antiderivatives of f(x). It is a family of functions and it is represented by the general form F(x) + C, where F'(x) = f(x) and C is the constant of integration. Continuity is a sufficient condition for integration. If a function f(x) is continuous on a closed interval [a, b], then it is integrable. |
 | Inductive reasoning | Inductive reasoning is proving something with evidence |
@@ -77,6 +78,9 @@ I plan to update this document, and add to it, over time.
 | Risk comparison | Comparing the risk profiles of two different decisions |
 | Risk reward analysis | We can measure the risk and reward of a decision |
 | Roots of unity | The nth roots of unity are the n complex solutions to the equation x^n = 1. There are exactly n complex solutions, counting multiplicity. We can actually construct a regular n-gon in the complex plane by plotting the nth roots of unity. For example, we can construct a regular hexagon by plotting the sixth roots of unity. |
+| Science | (1) Science is the algorithm for obtaining knowledge (2) A science is a field that can be developed using the scientific method |
+| Scientific language | Scientific language is language that is needed in a field and has a clear definition |
+| Scientific method | The scientific method is the algorithm for obtaining knowledge |
 | Structure | A structure is a set with operations that satisfy certain rules. Examples: real number field, complex number field, vector space, group, ring |
 | Symmetry | A symmetry of an object is an operation on the object that leaves the object unchanged. Examples: symmetries of a triangle, symmetries of a Platonic solid, symmetries of a Rubik's cube |
 | System | (1) An algorithm, a procedure, a list of instructions (2) A set of parts that work together and form a whole (Examples) Operating system, system of linear equations, digestive system, systematic thinking |
